@@ -1,8 +1,8 @@
 # Sum up 5 December's world news in one image
 
-[![Prize $100](https://img.shields.io/badge/prize-%24100-brightgreen)](https://make.fun/bounty/news-image-20261205)
-[![50 places](https://img.shields.io/badge/places-50-blue)](https://make.fun/bounty/news-image-20261205)
-[![Deadline 7 Dec 2026](https://img.shields.io/badge/deadline-7%20Dec%202026-orange)](https://make.fun/bounty/news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/hwanto/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/hwanto/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 A make.fun entry by [hwanto](https://github.com/hwanto): one program that writes a newspaper front page summing up Saturday 5 December 2026 to `/output/entry.png`.
 
